@@ -1,0 +1,20 @@
+.mfe2-btn{
+  background-color: #eb8430;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight:600;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 10px;
+}
+
+.count-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center
+}
